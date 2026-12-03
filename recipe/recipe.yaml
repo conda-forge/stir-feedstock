@@ -5,7 +5,7 @@ context:
   version: "6.5.0"
   # 6.5.0 + one commit for fixing test_listmode.py
   rev: "7ea5c91d627a96cfb74335e59bed7e5894596aac"
-  build_number: 1
+  build_number: 2
   dev_string: ""
   # lines below for dev build
   # need to increment dev number here when changing rev
@@ -70,7 +70,7 @@ requirements:
             - if: linux
               then: cuda-driver-dev
             - cuda-cudart-dev
-    - libparallelproj <3.0
+    - libparallelproj ~=3.0
     - if: not win
       then: root_base
       else: zlib
