@@ -28,6 +28,7 @@ mkdir build && cd build
 cmake ${CMAKE_ARGS} \
       -G "Ninja" \
       -D BUILD_SWIG_PYTHON:BOOL=OFF \
+      -D CMAKE_POSITION_INDEPENDENT_CODE:BOOL=ON \
       -D CMAKE_BUILD_TYPE=Release \
       -D STIR_OPENMP=ON \
       -D GRAPHICS=None \
