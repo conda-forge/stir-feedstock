@@ -3,6 +3,31 @@ About stir-feedstock
 
 Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/stir-feedstock/blob/main/LICENSE.txt)
 
+
+About stir
+----------
+
+Home: https://stir.sourceforge.net/
+
+Package license: Apache-2.0 AND LicenseRef-PARAPET-license
+
+Summary: Software for Tomographic Image Reconstruction (C++ libraries and utilities)
+
+Development: https://github.com/UCL/STIR
+
+Documentation: https://stir.sourceforge.net/documentation
+
+STIR is Open Source software for use in tomographic imaging.
+Its aim is to provide a Multi-Platform Object-Oriented framework for all data manipulations in tomographic imaging.
+Check the recipe at https://github.com/conda-forge/stir-feedstock/blob/main/recipe/recipe.yaml
+to see which dependencies are included in this conda package.
+
+This package contains the STIR libraries, utilities and CMake configuration, without Python support.
+It is built with ITK on all platforms and (where supported) ROOT on Linux and OSX.
+
+About stir
+----------
+
 Home: https://stir.sourceforge.net/
 
 Package license: Apache-2.0 AND LicenseRef-PARAPET-license
@@ -18,7 +43,7 @@ Its aim is to provide a Multi-Platform Object-Oriented framework for all data ma
 Check the recipe at https://github.com/conda-forge/stir-feedstock/blob/main/recipe/recipe.yaml
 to see which dependencies are included in this conda package.
 
-This package contains all STIR utilities and Python support. It is built with ITK on all platforms
+This package contains all STIR utilities (via libstir) and Python support. It is built with ITK on all platforms
 and (where supported) ROOT on Linux and OSX.
 
 Current build status
@@ -46,255 +71,66 @@ Current build status
         <table>
           <thead><tr><th>Variant</th><th>Status</th></tr></thead>
           <tbody><tr>
-              <td>osx_64_hdf51.14.6python3.11.____cpythonroot_base6.36.14</td>
+              <td>osx_64_hdf51.14.6root_base6.36.14</td>
               <td>
                 <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=6240&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/stir-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_hdf51.14.6python3.11.____cpythonroot_base6.36.14" alt="variant">
+                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/stir-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_hdf51.14.6root_base6.36.14" alt="variant">
                 </a>
               </td>
             </tr><tr>
-              <td>osx_64_hdf51.14.6python3.11.____cpythonroot_base6.38.6</td>
+              <td>osx_64_hdf51.14.6root_base6.38.6</td>
               <td>
                 <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=6240&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/stir-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_hdf51.14.6python3.11.____cpythonroot_base6.38.6" alt="variant">
+                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/stir-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_hdf51.14.6root_base6.38.6" alt="variant">
                 </a>
               </td>
             </tr><tr>
-              <td>osx_64_hdf51.14.6python3.11.____cpythonroot_base6.40.4</td>
+              <td>osx_64_hdf51.14.6root_base6.40.4</td>
               <td>
                 <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=6240&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/stir-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_hdf51.14.6python3.11.____cpythonroot_base6.40.4" alt="variant">
+                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/stir-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_hdf51.14.6root_base6.40.4" alt="variant">
                 </a>
               </td>
             </tr><tr>
-              <td>osx_64_hdf51.14.6python3.12.____cpythonroot_base6.36.14</td>
+              <td>osx_64_hdf52root_base6.36.14</td>
               <td>
                 <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=6240&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/stir-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_hdf51.14.6python3.12.____cpythonroot_base6.36.14" alt="variant">
+                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/stir-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_hdf52root_base6.36.14" alt="variant">
                 </a>
               </td>
             </tr><tr>
-              <td>osx_64_hdf51.14.6python3.12.____cpythonroot_base6.38.6</td>
+              <td>osx_64_hdf52root_base6.38.6</td>
               <td>
                 <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=6240&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/stir-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_hdf51.14.6python3.12.____cpythonroot_base6.38.6" alt="variant">
+                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/stir-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_hdf52root_base6.38.6" alt="variant">
                 </a>
               </td>
             </tr><tr>
-              <td>osx_64_hdf51.14.6python3.12.____cpythonroot_base6.40.4</td>
+              <td>osx_64_hdf52root_base6.40.4</td>
               <td>
                 <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=6240&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/stir-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_hdf51.14.6python3.12.____cpythonroot_base6.40.4" alt="variant">
+                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/stir-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_hdf52root_base6.40.4" alt="variant">
                 </a>
               </td>
             </tr><tr>
-              <td>osx_64_hdf51.14.6python3.13.____cp313root_base6.36.14</td>
+              <td>osx_arm64_root_base6.36.14</td>
               <td>
                 <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=6240&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/stir-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_hdf51.14.6python3.13.____cp313root_base6.36.14" alt="variant">
+                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/stir-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_arm64_root_base6.36.14" alt="variant">
                 </a>
               </td>
             </tr><tr>
-              <td>osx_64_hdf51.14.6python3.13.____cp313root_base6.38.6</td>
+              <td>osx_arm64_root_base6.38.6</td>
               <td>
                 <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=6240&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/stir-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_hdf51.14.6python3.13.____cp313root_base6.38.6" alt="variant">
+                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/stir-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_arm64_root_base6.38.6" alt="variant">
                 </a>
               </td>
             </tr><tr>
-              <td>osx_64_hdf51.14.6python3.13.____cp313root_base6.40.4</td>
+              <td>osx_arm64_root_base6.40.4</td>
               <td>
                 <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=6240&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/stir-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_hdf51.14.6python3.13.____cp313root_base6.40.4" alt="variant">
-                </a>
-              </td>
-            </tr><tr>
-              <td>osx_64_hdf51.14.6python3.14.____cp314root_base6.36.14</td>
-              <td>
-                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=6240&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/stir-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_hdf51.14.6python3.14.____cp314root_base6.36.14" alt="variant">
-                </a>
-              </td>
-            </tr><tr>
-              <td>osx_64_hdf51.14.6python3.14.____cp314root_base6.38.6</td>
-              <td>
-                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=6240&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/stir-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_hdf51.14.6python3.14.____cp314root_base6.38.6" alt="variant">
-                </a>
-              </td>
-            </tr><tr>
-              <td>osx_64_hdf51.14.6python3.14.____cp314root_base6.40.4</td>
-              <td>
-                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=6240&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/stir-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_hdf51.14.6python3.14.____cp314root_base6.40.4" alt="variant">
-                </a>
-              </td>
-            </tr><tr>
-              <td>osx_64_hdf52python3.11.____cpythonroot_base6.36.14</td>
-              <td>
-                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=6240&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/stir-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_hdf52python3.11.____cpythonroot_base6.36.14" alt="variant">
-                </a>
-              </td>
-            </tr><tr>
-              <td>osx_64_hdf52python3.11.____cpythonroot_base6.38.6</td>
-              <td>
-                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=6240&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/stir-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_hdf52python3.11.____cpythonroot_base6.38.6" alt="variant">
-                </a>
-              </td>
-            </tr><tr>
-              <td>osx_64_hdf52python3.11.____cpythonroot_base6.40.4</td>
-              <td>
-                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=6240&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/stir-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_hdf52python3.11.____cpythonroot_base6.40.4" alt="variant">
-                </a>
-              </td>
-            </tr><tr>
-              <td>osx_64_hdf52python3.12.____cpythonroot_base6.36.14</td>
-              <td>
-                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=6240&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/stir-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_hdf52python3.12.____cpythonroot_base6.36.14" alt="variant">
-                </a>
-              </td>
-            </tr><tr>
-              <td>osx_64_hdf52python3.12.____cpythonroot_base6.38.6</td>
-              <td>
-                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=6240&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/stir-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_hdf52python3.12.____cpythonroot_base6.38.6" alt="variant">
-                </a>
-              </td>
-            </tr><tr>
-              <td>osx_64_hdf52python3.12.____cpythonroot_base6.40.4</td>
-              <td>
-                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=6240&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/stir-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_hdf52python3.12.____cpythonroot_base6.40.4" alt="variant">
-                </a>
-              </td>
-            </tr><tr>
-              <td>osx_64_hdf52python3.13.____cp313root_base6.36.14</td>
-              <td>
-                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=6240&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/stir-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_hdf52python3.13.____cp313root_base6.36.14" alt="variant">
-                </a>
-              </td>
-            </tr><tr>
-              <td>osx_64_hdf52python3.13.____cp313root_base6.38.6</td>
-              <td>
-                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=6240&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/stir-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_hdf52python3.13.____cp313root_base6.38.6" alt="variant">
-                </a>
-              </td>
-            </tr><tr>
-              <td>osx_64_hdf52python3.13.____cp313root_base6.40.4</td>
-              <td>
-                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=6240&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/stir-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_hdf52python3.13.____cp313root_base6.40.4" alt="variant">
-                </a>
-              </td>
-            </tr><tr>
-              <td>osx_64_hdf52python3.14.____cp314root_base6.36.14</td>
-              <td>
-                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=6240&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/stir-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_hdf52python3.14.____cp314root_base6.36.14" alt="variant">
-                </a>
-              </td>
-            </tr><tr>
-              <td>osx_64_hdf52python3.14.____cp314root_base6.38.6</td>
-              <td>
-                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=6240&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/stir-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_hdf52python3.14.____cp314root_base6.38.6" alt="variant">
-                </a>
-              </td>
-            </tr><tr>
-              <td>osx_64_hdf52python3.14.____cp314root_base6.40.4</td>
-              <td>
-                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=6240&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/stir-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_hdf52python3.14.____cp314root_base6.40.4" alt="variant">
-                </a>
-              </td>
-            </tr><tr>
-              <td>osx_arm64_python3.11.____cpythonroot_base6.36.14</td>
-              <td>
-                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=6240&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/stir-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_arm64_python3.11.____cpythonroot_base6.36.14" alt="variant">
-                </a>
-              </td>
-            </tr><tr>
-              <td>osx_arm64_python3.11.____cpythonroot_base6.38.6</td>
-              <td>
-                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=6240&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/stir-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_arm64_python3.11.____cpythonroot_base6.38.6" alt="variant">
-                </a>
-              </td>
-            </tr><tr>
-              <td>osx_arm64_python3.11.____cpythonroot_base6.40.4</td>
-              <td>
-                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=6240&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/stir-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_arm64_python3.11.____cpythonroot_base6.40.4" alt="variant">
-                </a>
-              </td>
-            </tr><tr>
-              <td>osx_arm64_python3.12.____cpythonroot_base6.36.14</td>
-              <td>
-                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=6240&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/stir-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_arm64_python3.12.____cpythonroot_base6.36.14" alt="variant">
-                </a>
-              </td>
-            </tr><tr>
-              <td>osx_arm64_python3.12.____cpythonroot_base6.38.6</td>
-              <td>
-                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=6240&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/stir-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_arm64_python3.12.____cpythonroot_base6.38.6" alt="variant">
-                </a>
-              </td>
-            </tr><tr>
-              <td>osx_arm64_python3.12.____cpythonroot_base6.40.4</td>
-              <td>
-                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=6240&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/stir-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_arm64_python3.12.____cpythonroot_base6.40.4" alt="variant">
-                </a>
-              </td>
-            </tr><tr>
-              <td>osx_arm64_python3.13.____cp313root_base6.36.14</td>
-              <td>
-                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=6240&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/stir-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_arm64_python3.13.____cp313root_base6.36.14" alt="variant">
-                </a>
-              </td>
-            </tr><tr>
-              <td>osx_arm64_python3.13.____cp313root_base6.38.6</td>
-              <td>
-                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=6240&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/stir-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_arm64_python3.13.____cp313root_base6.38.6" alt="variant">
-                </a>
-              </td>
-            </tr><tr>
-              <td>osx_arm64_python3.13.____cp313root_base6.40.4</td>
-              <td>
-                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=6240&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/stir-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_arm64_python3.13.____cp313root_base6.40.4" alt="variant">
-                </a>
-              </td>
-            </tr><tr>
-              <td>osx_arm64_python3.14.____cp314root_base6.36.14</td>
-              <td>
-                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=6240&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/stir-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_arm64_python3.14.____cp314root_base6.36.14" alt="variant">
-                </a>
-              </td>
-            </tr><tr>
-              <td>osx_arm64_python3.14.____cp314root_base6.38.6</td>
-              <td>
-                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=6240&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/stir-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_arm64_python3.14.____cp314root_base6.38.6" alt="variant">
-                </a>
-              </td>
-            </tr><tr>
-              <td>osx_arm64_python3.14.____cp314root_base6.40.4</td>
-              <td>
-                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=6240&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/stir-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_arm64_python3.14.____cp314root_base6.40.4" alt="variant">
+                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/stir-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_arm64_root_base6.40.4" alt="variant">
                 </a>
               </td>
             </tr>
@@ -310,6 +146,7 @@ Current release info
 
 | Name | Downloads | Version | Platforms |
 | --- | --- | --- | --- |
+| [![Conda Recipe](https://img.shields.io/badge/recipe-libstir-green.svg)](https://anaconda.org/conda-forge/libstir) | [![Conda Downloads](https://img.shields.io/conda/dn/conda-forge/libstir.svg)](https://anaconda.org/conda-forge/libstir) | [![Conda Version](https://img.shields.io/conda/vn/conda-forge/libstir.svg)](https://anaconda.org/conda-forge/libstir) | [![Conda Platforms](https://img.shields.io/conda/pn/conda-forge/libstir.svg)](https://anaconda.org/conda-forge/libstir) |
 | [![Conda Recipe](https://img.shields.io/badge/recipe-stir-green.svg)](https://anaconda.org/conda-forge/stir) | [![Conda Downloads](https://img.shields.io/conda/dn/conda-forge/stir.svg)](https://anaconda.org/conda-forge/stir) | [![Conda Version](https://img.shields.io/conda/vn/conda-forge/stir.svg)](https://anaconda.org/conda-forge/stir) | [![Conda Platforms](https://img.shields.io/conda/pn/conda-forge/stir.svg)](https://anaconda.org/conda-forge/stir) |
 
 Installing stir
@@ -329,7 +166,7 @@ How to use
 <summary>With conda</summary>
 
 ```
-conda install stir
+conda install libstir stir
 ```
 
 </details>
@@ -338,7 +175,7 @@ conda install stir
 <summary>With mamba</summary>
 
 ```
-mamba install stir
+mamba install libstir stir
 ```
 
 </details>
@@ -348,9 +185,9 @@ mamba install stir
 
 ```
 # for adding to your local project
-pixi add stir
+pixi add libstir stir
 # for installing globally
-pixi global install stir
+pixi global install libstir stir
 ```
 
 </details>
@@ -358,13 +195,13 @@ pixi global install stir
 Search package versions
 -----------------------
 
-It is possible to list all of the versions of `stir` available on your platform:
+It is possible to list all of the versions of `libstir` available on your platform:
 
 <details>
 <summary>With conda</summary>
 
 ```
-conda search stir --channel conda-forge
+conda search libstir --channel conda-forge
 ```
 
 </details>
@@ -373,7 +210,7 @@ conda search stir --channel conda-forge
 <summary>With mamba</summary>
 
 ```
-mamba search stir --channel conda-forge
+mamba search libstir --channel conda-forge
 ```
 
 </details>
@@ -382,7 +219,7 @@ mamba search stir --channel conda-forge
 <summary>With pixi</summary>
 
 ```
-pixi search stir --channel conda-forge
+pixi search libstir --channel conda-forge
 ```
 
 </details>
@@ -392,13 +229,13 @@ pixi search stir --channel conda-forge
 
 ```
 # Search all versions available on your platform:
-mamba repoquery search stir --channel conda-forge
+mamba repoquery search libstir --channel conda-forge
 
-# List packages depending on `stir`:
-mamba repoquery whoneeds stir --channel conda-forge
+# List packages depending on `libstir`:
+mamba repoquery whoneeds libstir --channel conda-forge
 
-# List dependencies of `stir`:
-mamba repoquery depends stir --channel conda-forge
+# List dependencies of `libstir`:
+mamba repoquery depends libstir --channel conda-forge
 ```
 
 </details>

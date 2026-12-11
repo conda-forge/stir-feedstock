@@ -5,7 +5,7 @@ context:
   version: "6.5.0"
   # 6.5.0 + one commit for fixing test_listmode.py
   rev: "7ea5c91d627a96cfb74335e59bed7e5894596aac"
-  build_number: 2
+  build_number: 3
   dev_string: ""
   # lines below for dev build
   # need to increment dev number here when changing rev
@@ -15,8 +15,8 @@ context:
   cuda_major: ${{ (cuda_compiler_version | split(".") | first) if with_cuda else "0" }}
   cuda_build_prefix: ${{ "cuda" ~ (cuda_compiler_version | version_to_buildstring) if with_cuda else "cpu" }}
 
-package:
-  name: ${{ name | lower }}
+recipe:
+  name: ${{ name | lower }}-split
   version: ${{ version }}${{ dev_string }}
 
 source:
@@ -27,115 +27,206 @@ source:
 
 build:
   number: ${{ build_number + 200 if with_cuda else build_number }}
-  string: ${{ cuda_build_prefix }}_h${{ hash }}_${{ build_number + 200 if with_cuda else build_number }}
-  variant:
-    use_keys:
-      - ${{ "cuda" if with_cuda }}
-    down_prioritize_variant: ${{ 0 if with_cuda else 1 }}
-  script:
-    file: build
-requirements:
-  ignore_run_exports:
-    by_name:
-      - cudatoolkit
-  build:
-    - ${{ compiler('c') }}
-    - ${{ stdlib('c') }}
-    - ${{ compiler('cxx') }}
-    - if: with_cuda
-      then: ${{ compiler('cuda') }}
-    - if: osx
-      then: llvm-openmp
-    - if: linux
-      then: libgomp
-    - cmake
-    - ninja
-    - swig >=4.2
-  host:
-    - libboost-headers
-    - if: not win and not (osx and arm64)
-      then: hdf5
-    - if: not win and not (linux and aarch64) and not (osx and not arm64)
-      then: libpetsird ==0.12.2
-    - python
-    - numpy
-    - libitk-devel
-    - libitk
-    - nlohmann_json
-    - if: with_cuda
-      then:
-        - cuda-version ==${{ cuda_compiler_version }}
-        - if: (cuda_major | int) >= 12
-          then:
-            - if: linux
-              then: cuda-driver-dev
-            - cuda-cudart-dev
-    - libparallelproj ~=3.0
-    - if: not win
-      then: root_base
-      else: zlib
-  run:
-    - python
-    - if: with_cuda
-      then:
-        - __cuda
-        - cuda-version ==${{ cuda_compiler_version }}
-    # Needed for developers, see https://github.com/conda-forge/stir-feedstock/issues/120
-    - libboost-headers
-    - libitk-devel
-    - libparallelproj
-    - if: not win and not (linux and aarch64) and not (osx and not arm64)
-      then: libpetsird ==0.12.2
 
-tests:
-  - script:
-      - stir_config --config-dir
-      - python -c "import os; assert os.path.isdir(os.environ['STIR_CONFIG_DIR']) and os.path.isdir(os.environ['STIR_DOC_DIR'])"
-      - cd recon_test_pack
-      - if: not win
-        then:
-          # use ugly work-around to avoid the next test to run CUDA tests
-          - env TRAVIS=disable_cuda_tests ./run_test_simulate_and_recon.sh
-          - ./run_test_listmode_recon.sh
-          - ./run_test_simulate_and_recon_with_motion.sh
-          - ./run_scatter_tests.sh
-          - ./run_tests.sh --nointbp
-          - ./run_test_zoom_image.sh
-          - ./run_root_GATE.sh
-          - cd SPECT
-          - ./run_SPECT_tests.sh
-          - cd ..
-        else:
-          - run_tests
-      - cd ..
-      - pytest src/swig/test/python
+outputs:
+  # The C++ libraries, utilities and CMake config. Does not depend on python,
+  # so it is built once per CI job and shared by all python variants of `stir`.
+  # (root_base pulls in python, but the ROOT C++ libraries STIR links to do not
+  # depend on the python version.)
+  - package:
+      name: libstir
+    build:
+      string: ${{ cuda_build_prefix }}_h${{ hash }}_${{ build_number + 200 if with_cuda else build_number }}
+      variant:
+        use_keys:
+          - ${{ "cuda" if with_cuda }}
+        down_prioritize_variant: ${{ 0 if with_cuda else 1 }}
+      script:
+        file: build_libstir
     requirements:
+      ignore_run_exports:
+        by_name:
+          - cudatoolkit
+      build:
+        - ${{ compiler('c') }}
+        - ${{ stdlib('c') }}
+        - ${{ compiler('cxx') }}
+        - if: with_cuda
+          then: ${{ compiler('cuda') }}
+        - if: osx
+          then: llvm-openmp
+        - if: linux
+          then: libgomp
+        - cmake
+        - ninja
+      host:
+        - libboost-headers
+        - if: not win and not (osx and arm64)
+          then: hdf5
+        - if: not win and not (linux and aarch64) and not (osx and not arm64)
+          then: libpetsird ==0.12.2
+        - libitk-devel
+        - libitk
+        - nlohmann_json
+        - if: with_cuda
+          then:
+            - cuda-version ==${{ cuda_compiler_version }}
+            - if: (cuda_major | int) >= 12
+              then:
+                - if: linux
+                  then: cuda-driver-dev
+                - cuda-cudart-dev
+        - libparallelproj ~=3.0
+        - if: not win
+          then: root_base
+          else: zlib
       run:
-        - pytest
-        - matplotlib
-    files:
-      source:
-        - recon_test_pack
-        - examples
-        - src/swig/test/python
+        - if: with_cuda
+          then:
+            - __cuda
+            - cuda-version ==${{ cuda_compiler_version }}
+        # Needed for developers, see https://github.com/conda-forge/stir-feedstock/issues/120
+        - libboost-headers
+        - libitk-devel
+        - libparallelproj
+        - if: not win and not (linux and aarch64) and not (osx and not arm64)
+          then: libpetsird ==0.12.2
+    tests:
+      - script:
+          - stir_config --config-dir
+          - if: not win
+            then:
+              - test -d "${STIR_CONFIG_DIR}"
+              - test -d "${STIR_DOC_DIR}"
+            else:
+              - if not exist "%STIR_CONFIG_DIR%" exit 1
+              - if not exist "%STIR_DOC_DIR%" exit 1
+          - cd recon_test_pack
+          - if: not win
+            then:
+              # use ugly work-around to avoid the next test to run CUDA tests
+              - env TRAVIS=disable_cuda_tests ./run_test_simulate_and_recon.sh
+              - ./run_test_listmode_recon.sh
+              - ./run_test_simulate_and_recon_with_motion.sh
+              - ./run_scatter_tests.sh
+              - ./run_tests.sh --nointbp
+              - ./run_test_zoom_image.sh
+              - ./run_root_GATE.sh
+              - cd SPECT
+              - ./run_SPECT_tests.sh
+              - cd ..
+            else:
+              - run_tests
+        files:
+          source:
+            - recon_test_pack
+            - examples
+    about:
+      summary: Software for Tomographic Image Reconstruction (C++ libraries and utilities)
+      description: |
+        STIR is Open Source software for use in tomographic imaging.
+        Its aim is to provide a Multi-Platform Object-Oriented framework for all data manipulations in tomographic imaging.
+        Check the recipe at https://github.com/conda-forge/stir-feedstock/blob/main/recipe/recipe.yaml
+        to see which dependencies are included in this conda package.
+
+        This package contains the STIR libraries, utilities and CMake configuration, without Python support.
+        It is built with ITK on all platforms and (where supported) ROOT on Linux and OSX.
+
+  # The SWIG Python bindings, built for each python version against libstir
+  - package:
+      name: stir
+    build:
+      string: ${{ cuda_build_prefix }}_h${{ hash }}_${{ build_number + 200 if with_cuda else build_number }}
+      variant:
+        use_keys:
+          - ${{ "cuda" if with_cuda }}
+        down_prioritize_variant: ${{ 0 if with_cuda else 1 }}
+      script:
+        file: build_stir
+    requirements:
+      ignore_run_exports:
+        by_name:
+          - cudatoolkit
+      build:
+        - ${{ compiler('c') }}
+        - ${{ stdlib('c') }}
+        - ${{ compiler('cxx') }}
+        - if: with_cuda
+          then: ${{ compiler('cuda') }}
+        - if: osx
+          then: llvm-openmp
+        - if: linux
+          then: libgomp
+        - cmake
+        - ninja
+        - swig >=4.2
+      host:
+        - python
+        - numpy
+        - ${{ pin_subpackage('libstir', exact=True) }}
+        # Dependencies of libstir that STIRConfig.cmake looks for
+        - libboost-headers
+        - if: not win and not (osx and arm64)
+          then: hdf5
+        - if: not win and not (linux and aarch64) and not (osx and not arm64)
+          then: libpetsird ==0.12.2
+        - libitk-devel
+        - libitk
+        - nlohmann_json
+        - if: with_cuda
+          then:
+            - cuda-version ==${{ cuda_compiler_version }}
+            - if: (cuda_major | int) >= 12
+              then:
+                - if: linux
+                  then: cuda-driver-dev
+                - cuda-cudart-dev
+        - libparallelproj ~=3.0
+        - if: not win
+          then: root_base
+          else: zlib
+      run:
+        - python
+        - ${{ pin_subpackage('libstir', exact=True) }}
+    tests:
+      - python:
+          imports:
+            - stir
+            - stirextra
+          pip_check: false
+      - script:
+          - python -c "import os; assert os.path.isdir(os.environ['STIR_CONFIG_DIR']) and os.path.isdir(os.environ['STIR_DOC_DIR'])"
+          - pytest src/swig/test/python
+        requirements:
+          run:
+            - pytest
+            - matplotlib
+        files:
+          source:
+            - recon_test_pack
+            - examples
+            - src/swig/test/python
+    about:
+      summary: Software for Tomographic Image Reconstruction
+      description: |
+        STIR is Open Source software for use in tomographic imaging.
+        Its aim is to provide a Multi-Platform Object-Oriented framework for all data manipulations in tomographic imaging.
+        Check the recipe at https://github.com/conda-forge/stir-feedstock/blob/main/recipe/recipe.yaml
+        to see which dependencies are included in this conda package.
+
+        This package contains all STIR utilities (via libstir) and Python support. It is built with ITK on all platforms
+        and (where supported) ROOT on Linux and OSX.
 
 about:
   homepage: https://stir.sourceforge.net/
   license: Apache-2.0 AND LicenseRef-PARAPET-license
   license_file: LICENSE.txt
   summary: Software for Tomographic Image Reconstruction
-  description: |
-    STIR is Open Source software for use in tomographic imaging.
-    Its aim is to provide a Multi-Platform Object-Oriented framework for all data manipulations in tomographic imaging.
-    Check the recipe at https://github.com/conda-forge/stir-feedstock/blob/main/recipe/recipe.yaml
-    to see which dependencies are included in this conda package.
-
-    This package contains all STIR utilities and Python support. It is built with ITK on all platforms
-    and (where supported) ROOT on Linux and OSX.
   documentation: https://stir.sourceforge.net/documentation
   repository: https://github.com/UCL/STIR
 
 extra:
+  feedstock-name: stir
   recipe-maintainers:
     - KrisThielemans
     - paskino
