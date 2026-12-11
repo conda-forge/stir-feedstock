@@ -163,16 +163,18 @@ outputs:
       host:
         - python
         - numpy
+        # libboost-headers, libitk-devel, libparallelproj and libpetsird come in
+        # via the run dependencies of libstir
         - ${{ pin_subpackage('libstir', exact=True) }}
-        # Dependencies of libstir that STIRConfig.cmake looks for
-        - libboost-headers
+        # Variant keys: keep the stir hash tied to the matching libstir variant
         - if: not win and not (osx and arm64)
           then: hdf5
-        - if: not win and not (linux and aarch64) and not (osx and not arm64)
-          then: libpetsird ==0.12.2
-        - libitk-devel
-        - libitk
+        - if: not win
+          then: root_base
+        # Not run dependencies of libstir, but needed to build against it:
+        # included by stir/RadionuclideDB.h
         - nlohmann_json
+        # STIRConfig.cmake calls find_package(CUDAToolkit) and enable_language(CUDA)
         - if: with_cuda
           then:
             - cuda-version ==${{ cuda_compiler_version }}
@@ -181,10 +183,6 @@ outputs:
                 - if: linux
                   then: cuda-driver-dev
                 - cuda-cudart-dev
-        - libparallelproj ~=3.0
-        - if: not win
-          then: root_base
-          else: zlib
       run:
         - python
         - ${{ pin_subpackage('libstir', exact=True) }}
