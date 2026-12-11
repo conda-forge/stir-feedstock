@@ -50,6 +50,11 @@ if(STIR_BUILT_WITH_OpenMP)
 endif()
 
 include_directories(BEFORE "${STIR_INCLUDE_DIRS}")
+# stir/format.h falls back to STIR's bundled {fmt} submodule if std::format is
+# missing (e.g. MSVC here), but libstir does not install it. Use the source copy.
+if(EXISTS "${STIR_SOURCE_DIR}/external_helpers/fmt/include")
+  include_directories(AFTER "${STIR_SOURCE_DIR}/external_helpers/fmt/include")
+endif()
 
 set(BUILD_SWIG_PYTHON ON)
 set(BUILD_DOCUMENTATION OFF)
