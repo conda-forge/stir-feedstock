@@ -20,7 +20,7 @@ cxx_compiler_version:
 - '22'
 hdf5:
 - '2'
-libboost_headers:
+libboost_devel:
 - '1.90'
 libitk_devel:
 - '5.4'

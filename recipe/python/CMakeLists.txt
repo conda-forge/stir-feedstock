@@ -28,26 +28,17 @@ foreach(part MAJOR MINOR PATCH)
   string(APPEND VERSION "${_v}")
 endforeach()
 
-# Find out which optional features the installed STIR was built with.
+# Find out which optional features the installed STIR was built with
+# and set variables used by STIR's src/swig/CMakeLists.txt.
 # (STIR_WITH_CUDA and parallelproj_FOUND are already set by STIRConfig.cmake.)
-file(STRINGS "${STIR_INCLUDE_DIRS}/stir/config.h" _stir_defines
-     REGEX "^#define (HAVE_ITK|HAVE_JSON|HAVE_ECAT)( |$)")
-foreach(_def HAVE_ITK HAVE_JSON)
-  if(_stir_defines MATCHES "#define ${_def}")
-    set(${_def} ON)
-  endif()
-endforeach()
-if(_stir_defines MATCHES "#define HAVE_ECAT")
-  set(HAVE_LLN_MATRIX ON)
+set (HAVE_ITK ${STIR_BUILT_WITH_ITK})
+set (HAVE_HDF5 ${STIR_BUILT_WITH_HDF5})
+if (nlohmann_json_FOUND)
+  set(HAVE_JSON ON)
 endif()
+set (HAVE_LLN_MATRIX ${STIR_BUILT_WITH_LLN_MATRIX})
 message(STATUS "STIR features: HAVE_ITK=${HAVE_ITK} HAVE_JSON=${HAVE_JSON} HAVE_LLN_MATRIX=${HAVE_LLN_MATRIX} "
                "STIR_WITH_CUDA=${STIR_WITH_CUDA} parallelproj_FOUND=${parallelproj_FOUND}")
-
-# STIR compiles everything with the OpenMP flags if it was built with OpenMP
-if(STIR_BUILT_WITH_OpenMP)
-  separate_arguments(_omp_flags NATIVE_COMMAND "${OpenMP_CXX_FLAGS}")
-  add_compile_options(${_omp_flags})
-endif()
 
 include_directories(BEFORE "${STIR_INCLUDE_DIRS}")
 # stir/format.h falls back to STIR's bundled {fmt} submodule if std::format is

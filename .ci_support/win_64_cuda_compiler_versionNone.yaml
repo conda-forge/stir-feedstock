@@ -16,7 +16,7 @@ cxx_compiler:
 - vs
 cxx_compiler_version:
 - '2022'
-libboost_headers:
+libboost_devel:
 - '1.90'
 libitk_devel:
 - '5.4'
