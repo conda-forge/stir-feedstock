@@ -19,8 +19,8 @@ cxx_compiler:
 cxx_compiler_version:
 - '22'
 hdf5:
-- 1.14.6
-libboost_devel:
+- '2'
+libboost_headers:
 - '1.90'
 libitk_devel:
 - '5.4'
@@ -40,7 +40,7 @@ python:
 - 3.13.* *_cp313
 - 3.14.* *_cp314
 root_base:
-- 6.40.4
+- 6.42.2
 target_platform:
 - osx-64
 zip_keys:

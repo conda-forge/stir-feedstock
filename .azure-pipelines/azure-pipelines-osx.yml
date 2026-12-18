@@ -8,16 +8,6 @@ jobs:
     vmImage: $(vm_image)
   strategy:
     matrix:
-      osx_64_hdf51.14.6root_base6.36.14:
-        CONFIG: osx_64_hdf51.14.6root_base6.36.14
-        UPLOAD_PACKAGES: 'True'
-        build_workspace_dir: ~/miniforge3/conda-bld
-        free_disk_space: quick
-        pagefile_size: 0
-        resize_partitions: false
-        store_build_artifacts: false
-        tools_install_dir: ~/miniforge3
-        vm_image: macOS-15
       osx_64_hdf51.14.6root_base6.38.6:
         CONFIG: osx_64_hdf51.14.6root_base6.38.6
         UPLOAD_PACKAGES: 'True'
@@ -28,8 +18,8 @@ jobs:
         store_build_artifacts: false
         tools_install_dir: ~/miniforge3
         vm_image: macOS-15
-      osx_64_hdf51.14.6root_base6.40.4:
-        CONFIG: osx_64_hdf51.14.6root_base6.40.4
+      osx_64_hdf51.14.6root_base6.40.6:
+        CONFIG: osx_64_hdf51.14.6root_base6.40.6
         UPLOAD_PACKAGES: 'True'
         build_workspace_dir: ~/miniforge3/conda-bld
         free_disk_space: quick
@@ -38,8 +28,8 @@ jobs:
         store_build_artifacts: false
         tools_install_dir: ~/miniforge3
         vm_image: macOS-15
-      osx_64_hdf52root_base6.36.14:
-        CONFIG: osx_64_hdf52root_base6.36.14
+      osx_64_hdf51.14.6root_base6.42.2:
+        CONFIG: osx_64_hdf51.14.6root_base6.42.2
         UPLOAD_PACKAGES: 'True'
         build_workspace_dir: ~/miniforge3/conda-bld
         free_disk_space: quick
@@ -58,8 +48,8 @@ jobs:
         store_build_artifacts: false
         tools_install_dir: ~/miniforge3
         vm_image: macOS-15
-      osx_64_hdf52root_base6.40.4:
-        CONFIG: osx_64_hdf52root_base6.40.4
+      osx_64_hdf52root_base6.40.6:
+        CONFIG: osx_64_hdf52root_base6.40.6
         UPLOAD_PACKAGES: 'True'
         build_workspace_dir: ~/miniforge3/conda-bld
         free_disk_space: quick
@@ -68,8 +58,8 @@ jobs:
         store_build_artifacts: false
         tools_install_dir: ~/miniforge3
         vm_image: macOS-15
-      osx_arm64_root_base6.36.14:
-        CONFIG: osx_arm64_root_base6.36.14
+      osx_64_hdf52root_base6.42.2:
+        CONFIG: osx_64_hdf52root_base6.42.2
         UPLOAD_PACKAGES: 'True'
         build_workspace_dir: ~/miniforge3/conda-bld
         free_disk_space: quick
@@ -77,7 +67,7 @@ jobs:
         resize_partitions: false
         store_build_artifacts: false
         tools_install_dir: ~/miniforge3
-        vm_image: macOS-15-arm64
+        vm_image: macOS-15
       osx_arm64_root_base6.38.6:
         CONFIG: osx_arm64_root_base6.38.6
         UPLOAD_PACKAGES: 'True'
@@ -88,8 +78,18 @@ jobs:
         store_build_artifacts: false
         tools_install_dir: ~/miniforge3
         vm_image: macOS-15-arm64
-      osx_arm64_root_base6.40.4:
-        CONFIG: osx_arm64_root_base6.40.4
+      osx_arm64_root_base6.40.6:
+        CONFIG: osx_arm64_root_base6.40.6
+        UPLOAD_PACKAGES: 'True'
+        build_workspace_dir: ~/miniforge3/conda-bld
+        free_disk_space: quick
+        pagefile_size: 0
+        resize_partitions: false
+        store_build_artifacts: false
+        tools_install_dir: ~/miniforge3
+        vm_image: macOS-15-arm64
+      osx_arm64_root_base6.42.2:
+        CONFIG: osx_arm64_root_base6.42.2
         UPLOAD_PACKAGES: 'True'
         build_workspace_dir: ~/miniforge3/conda-bld
         free_disk_space: quick

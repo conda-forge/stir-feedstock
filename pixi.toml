@@ -38,15 +38,6 @@ description = "List contents of all packages found in rattler-build build direct
 [feature.build.tasks.build]
 cmd = "rattler-build build --recipe recipe"
 description = "Build stir-feedstock directly (without setup scripts), no particular variant specified"
-[feature.build.tasks."build-linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.36.14"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.36.14.yaml --target-platform linux-64"
-description = "Build stir-feedstock with variant linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.36.14 directly (without setup scripts)"
-[feature.build.tasks."debug-linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.36.14"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.36.14.yaml --target-platform linux-64"
-description = "Debug stir-feedstock with variant linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.36.14 directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.36.14"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.36.14.yaml"
-description = "List contents of stir-feedstock packages built for variant linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.36.14"
 [feature.build.tasks."build-linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.38.6"]
 cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.38.6.yaml --target-platform linux-64"
 description = "Build stir-feedstock with variant linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.38.6 directly (without setup scripts)"
@@ -56,24 +47,24 @@ description = "Debug stir-feedstock with variant linux_64_c_compiler_version14c_
 [feature.build.tasks."inspect-linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.38.6"]
 cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.38.6.yaml"
 description = "List contents of stir-feedstock packages built for variant linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.38.6"
-[feature.build.tasks."build-linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.40.4"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.40.4.yaml --target-platform linux-64"
-description = "Build stir-feedstock with variant linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.40.4 directly (without setup scripts)"
-[feature.build.tasks."debug-linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.40.4"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.40.4.yaml --target-platform linux-64"
-description = "Debug stir-feedstock with variant linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.40.4 directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.40.4"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.40.4.yaml"
-description = "List contents of stir-feedstock packages built for variant linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.40.4"
-[feature.build.tasks."build-linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.36.14"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.36.14.yaml --target-platform linux-64"
-description = "Build stir-feedstock with variant linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.36.14 directly (without setup scripts)"
-[feature.build.tasks."debug-linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.36.14"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.36.14.yaml --target-platform linux-64"
-description = "Debug stir-feedstock with variant linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.36.14 directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.36.14"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.36.14.yaml"
-description = "List contents of stir-feedstock packages built for variant linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.36.14"
+[feature.build.tasks."build-linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.40.6"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.40.6.yaml --target-platform linux-64"
+description = "Build stir-feedstock with variant linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.40.6 directly (without setup scripts)"
+[feature.build.tasks."debug-linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.40.6"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.40.6.yaml --target-platform linux-64"
+description = "Debug stir-feedstock with variant linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.40.6 directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.40.6"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.40.6.yaml"
+description = "List contents of stir-feedstock packages built for variant linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.40.6"
+[feature.build.tasks."build-linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.42.2"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.42.2.yaml --target-platform linux-64"
+description = "Build stir-feedstock with variant linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.42.2 directly (without setup scripts)"
+[feature.build.tasks."debug-linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.42.2"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.42.2.yaml --target-platform linux-64"
+description = "Debug stir-feedstock with variant linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.42.2 directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.42.2"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.42.2.yaml"
+description = "List contents of stir-feedstock packages built for variant linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.42.2"
 [feature.build.tasks."build-linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.38.6"]
 cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.38.6.yaml --target-platform linux-64"
 description = "Build stir-feedstock with variant linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.38.6 directly (without setup scripts)"
@@ -83,24 +74,24 @@ description = "Debug stir-feedstock with variant linux_64_c_compiler_version14c_
 [feature.build.tasks."inspect-linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.38.6"]
 cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.38.6.yaml"
 description = "List contents of stir-feedstock packages built for variant linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.38.6"
-[feature.build.tasks."build-linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.40.4"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.40.4.yaml --target-platform linux-64"
-description = "Build stir-feedstock with variant linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.40.4 directly (without setup scripts)"
-[feature.build.tasks."debug-linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.40.4"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.40.4.yaml --target-platform linux-64"
-description = "Debug stir-feedstock with variant linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.40.4 directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.40.4"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.40.4.yaml"
-description = "List contents of stir-feedstock packages built for variant linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.40.4"
-[feature.build.tasks."build-linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.36.14"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.36.14.yaml --target-platform linux-64"
-description = "Build stir-feedstock with variant linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.36.14 directly (without setup scripts)"
-[feature.build.tasks."debug-linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.36.14"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.36.14.yaml --target-platform linux-64"
-description = "Debug stir-feedstock with variant linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.36.14 directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.36.14"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.36.14.yaml"
-description = "List contents of stir-feedstock packages built for variant linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.36.14"
+[feature.build.tasks."build-linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.40.6"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.40.6.yaml --target-platform linux-64"
+description = "Build stir-feedstock with variant linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.40.6 directly (without setup scripts)"
+[feature.build.tasks."debug-linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.40.6"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.40.6.yaml --target-platform linux-64"
+description = "Debug stir-feedstock with variant linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.40.6 directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.40.6"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.40.6.yaml"
+description = "List contents of stir-feedstock packages built for variant linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.40.6"
+[feature.build.tasks."build-linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.42.2"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.42.2.yaml --target-platform linux-64"
+description = "Build stir-feedstock with variant linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.42.2 directly (without setup scripts)"
+[feature.build.tasks."debug-linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.42.2"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.42.2.yaml --target-platform linux-64"
+description = "Debug stir-feedstock with variant linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.42.2 directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.42.2"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.42.2.yaml"
+description = "List contents of stir-feedstock packages built for variant linux_64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.42.2"
 [feature.build.tasks."build-linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.38.6"]
 cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.38.6.yaml --target-platform linux-64"
 description = "Build stir-feedstock with variant linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.38.6 directly (without setup scripts)"
@@ -110,24 +101,24 @@ description = "Debug stir-feedstock with variant linux_64_c_compiler_version15c_
 [feature.build.tasks."inspect-linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.38.6"]
 cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.38.6.yaml"
 description = "List contents of stir-feedstock packages built for variant linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.38.6"
-[feature.build.tasks."build-linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.40.4"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.40.4.yaml --target-platform linux-64"
-description = "Build stir-feedstock with variant linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.40.4 directly (without setup scripts)"
-[feature.build.tasks."debug-linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.40.4"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.40.4.yaml --target-platform linux-64"
-description = "Debug stir-feedstock with variant linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.40.4 directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.40.4"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.40.4.yaml"
-description = "List contents of stir-feedstock packages built for variant linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.40.4"
-[feature.build.tasks."build-linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.36.14"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.36.14.yaml --target-platform linux-64"
-description = "Build stir-feedstock with variant linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.36.14 directly (without setup scripts)"
-[feature.build.tasks."debug-linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.36.14"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.36.14.yaml --target-platform linux-64"
-description = "Debug stir-feedstock with variant linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.36.14 directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.36.14"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.36.14.yaml"
-description = "List contents of stir-feedstock packages built for variant linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.36.14"
+[feature.build.tasks."build-linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.40.6"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.40.6.yaml --target-platform linux-64"
+description = "Build stir-feedstock with variant linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.40.6 directly (without setup scripts)"
+[feature.build.tasks."debug-linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.40.6"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.40.6.yaml --target-platform linux-64"
+description = "Debug stir-feedstock with variant linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.40.6 directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.40.6"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.40.6.yaml"
+description = "List contents of stir-feedstock packages built for variant linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.40.6"
+[feature.build.tasks."build-linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.42.2"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.42.2.yaml --target-platform linux-64"
+description = "Build stir-feedstock with variant linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.42.2 directly (without setup scripts)"
+[feature.build.tasks."debug-linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.42.2"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.42.2.yaml --target-platform linux-64"
+description = "Debug stir-feedstock with variant linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.42.2 directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.42.2"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.42.2.yaml"
+description = "List contents of stir-feedstock packages built for variant linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.42.2"
 [feature.build.tasks."build-linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.38.6"]
 cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.38.6.yaml --target-platform linux-64"
 description = "Build stir-feedstock with variant linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.38.6 directly (without setup scripts)"
@@ -137,24 +128,24 @@ description = "Debug stir-feedstock with variant linux_64_c_compiler_version15c_
 [feature.build.tasks."inspect-linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.38.6"]
 cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.38.6.yaml"
 description = "List contents of stir-feedstock packages built for variant linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.38.6"
-[feature.build.tasks."build-linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.40.4"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.40.4.yaml --target-platform linux-64"
-description = "Build stir-feedstock with variant linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.40.4 directly (without setup scripts)"
-[feature.build.tasks."debug-linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.40.4"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.40.4.yaml --target-platform linux-64"
-description = "Debug stir-feedstock with variant linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.40.4 directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.40.4"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.40.4.yaml"
-description = "List contents of stir-feedstock packages built for variant linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.40.4"
-[feature.build.tasks."build-linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.36.14"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.36.14.yaml --target-platform linux-64"
-description = "Build stir-feedstock with variant linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.36.14 directly (without setup scripts)"
-[feature.build.tasks."debug-linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.36.14"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.36.14.yaml --target-platform linux-64"
-description = "Debug stir-feedstock with variant linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.36.14 directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.36.14"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.36.14.yaml"
-description = "List contents of stir-feedstock packages built for variant linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.36.14"
+[feature.build.tasks."build-linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.40.6"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.40.6.yaml --target-platform linux-64"
+description = "Build stir-feedstock with variant linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.40.6 directly (without setup scripts)"
+[feature.build.tasks."debug-linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.40.6"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.40.6.yaml --target-platform linux-64"
+description = "Debug stir-feedstock with variant linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.40.6 directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.40.6"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.40.6.yaml"
+description = "List contents of stir-feedstock packages built for variant linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.40.6"
+[feature.build.tasks."build-linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.42.2"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.42.2.yaml --target-platform linux-64"
+description = "Build stir-feedstock with variant linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.42.2 directly (without setup scripts)"
+[feature.build.tasks."debug-linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.42.2"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.42.2.yaml --target-platform linux-64"
+description = "Debug stir-feedstock with variant linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.42.2 directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.42.2"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.42.2.yaml"
+description = "List contents of stir-feedstock packages built for variant linux_64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.42.2"
 [feature.build.tasks."build-linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.38.6"]
 cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.38.6.yaml --target-platform linux-64"
 description = "Build stir-feedstock with variant linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.38.6 directly (without setup scripts)"
@@ -164,24 +155,24 @@ description = "Debug stir-feedstock with variant linux_64_c_compiler_version15c_
 [feature.build.tasks."inspect-linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.38.6"]
 cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.38.6.yaml"
 description = "List contents of stir-feedstock packages built for variant linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.38.6"
-[feature.build.tasks."build-linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.40.4"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.40.4.yaml --target-platform linux-64"
-description = "Build stir-feedstock with variant linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.40.4 directly (without setup scripts)"
-[feature.build.tasks."debug-linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.40.4"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.40.4.yaml --target-platform linux-64"
-description = "Debug stir-feedstock with variant linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.40.4 directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.40.4"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.40.4.yaml"
-description = "List contents of stir-feedstock packages built for variant linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.40.4"
-[feature.build.tasks."build-linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.36.14"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.36.14.yaml --target-platform linux-64"
-description = "Build stir-feedstock with variant linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.36.14 directly (without setup scripts)"
-[feature.build.tasks."debug-linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.36.14"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.36.14.yaml --target-platform linux-64"
-description = "Debug stir-feedstock with variant linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.36.14 directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.36.14"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.36.14.yaml"
-description = "List contents of stir-feedstock packages built for variant linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.36.14"
+[feature.build.tasks."build-linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.40.6"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.40.6.yaml --target-platform linux-64"
+description = "Build stir-feedstock with variant linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.40.6 directly (without setup scripts)"
+[feature.build.tasks."debug-linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.40.6"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.40.6.yaml --target-platform linux-64"
+description = "Debug stir-feedstock with variant linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.40.6 directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.40.6"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.40.6.yaml"
+description = "List contents of stir-feedstock packages built for variant linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.40.6"
+[feature.build.tasks."build-linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.42.2"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.42.2.yaml --target-platform linux-64"
+description = "Build stir-feedstock with variant linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.42.2 directly (without setup scripts)"
+[feature.build.tasks."debug-linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.42.2"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.42.2.yaml --target-platform linux-64"
+description = "Debug stir-feedstock with variant linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.42.2 directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.42.2"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.42.2.yaml"
+description = "List contents of stir-feedstock packages built for variant linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.42.2"
 [feature.build.tasks."build-linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.38.6"]
 cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.38.6.yaml --target-platform linux-64"
 description = "Build stir-feedstock with variant linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.38.6 directly (without setup scripts)"
@@ -191,24 +182,24 @@ description = "Debug stir-feedstock with variant linux_64_c_compiler_version15c_
 [feature.build.tasks."inspect-linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.38.6"]
 cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.38.6.yaml"
 description = "List contents of stir-feedstock packages built for variant linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.38.6"
-[feature.build.tasks."build-linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.40.4"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.40.4.yaml --target-platform linux-64"
-description = "Build stir-feedstock with variant linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.40.4 directly (without setup scripts)"
-[feature.build.tasks."debug-linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.40.4"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.40.4.yaml --target-platform linux-64"
-description = "Debug stir-feedstock with variant linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.40.4 directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.40.4"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.40.4.yaml"
-description = "List contents of stir-feedstock packages built for variant linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.40.4"
-[feature.build.tasks."build-linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.36.14"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.36.14.yaml --target-platform linux-aarch64"
-description = "Build stir-feedstock with variant linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.36.14 directly (without setup scripts)"
-[feature.build.tasks."debug-linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.36.14"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.36.14.yaml --target-platform linux-aarch64"
-description = "Debug stir-feedstock with variant linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.36.14 directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.36.14"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.36.14.yaml"
-description = "List contents of stir-feedstock packages built for variant linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.36.14"
+[feature.build.tasks."build-linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.40.6"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.40.6.yaml --target-platform linux-64"
+description = "Build stir-feedstock with variant linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.40.6 directly (without setup scripts)"
+[feature.build.tasks."debug-linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.40.6"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.40.6.yaml --target-platform linux-64"
+description = "Debug stir-feedstock with variant linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.40.6 directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.40.6"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.40.6.yaml"
+description = "List contents of stir-feedstock packages built for variant linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.40.6"
+[feature.build.tasks."build-linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.42.2"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.42.2.yaml --target-platform linux-64"
+description = "Build stir-feedstock with variant linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.42.2 directly (without setup scripts)"
+[feature.build.tasks."debug-linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.42.2"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.42.2.yaml --target-platform linux-64"
+description = "Debug stir-feedstock with variant linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.42.2 directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.42.2"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.42.2.yaml"
+description = "List contents of stir-feedstock packages built for variant linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.42.2"
 [feature.build.tasks."build-linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.38.6"]
 cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.38.6.yaml --target-platform linux-aarch64"
 description = "Build stir-feedstock with variant linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.38.6 directly (without setup scripts)"
@@ -218,24 +209,24 @@ description = "Debug stir-feedstock with variant linux_aarch64_c_compiler_versio
 [feature.build.tasks."inspect-linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.38.6"]
 cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.38.6.yaml"
 description = "List contents of stir-feedstock packages built for variant linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.38.6"
-[feature.build.tasks."build-linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.40.4"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.40.4.yaml --target-platform linux-aarch64"
-description = "Build stir-feedstock with variant linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.40.4 directly (without setup scripts)"
-[feature.build.tasks."debug-linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.40.4"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.40.4.yaml --target-platform linux-aarch64"
-description = "Debug stir-feedstock with variant linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.40.4 directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.40.4"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.40.4.yaml"
-description = "List contents of stir-feedstock packages built for variant linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.40.4"
-[feature.build.tasks."build-linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.36.14"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.36.14.yaml --target-platform linux-aarch64"
-description = "Build stir-feedstock with variant linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.36.14 directly (without setup scripts)"
-[feature.build.tasks."debug-linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.36.14"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.36.14.yaml --target-platform linux-aarch64"
-description = "Debug stir-feedstock with variant linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.36.14 directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.36.14"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.36.14.yaml"
-description = "List contents of stir-feedstock packages built for variant linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.36.14"
+[feature.build.tasks."build-linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.40.6"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.40.6.yaml --target-platform linux-aarch64"
+description = "Build stir-feedstock with variant linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.40.6 directly (without setup scripts)"
+[feature.build.tasks."debug-linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.40.6"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.40.6.yaml --target-platform linux-aarch64"
+description = "Debug stir-feedstock with variant linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.40.6 directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.40.6"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.40.6.yaml"
+description = "List contents of stir-feedstock packages built for variant linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.40.6"
+[feature.build.tasks."build-linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.42.2"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.42.2.yaml --target-platform linux-aarch64"
+description = "Build stir-feedstock with variant linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.42.2 directly (without setup scripts)"
+[feature.build.tasks."debug-linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.42.2"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.42.2.yaml --target-platform linux-aarch64"
+description = "Debug stir-feedstock with variant linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.42.2 directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.42.2"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.42.2.yaml"
+description = "List contents of stir-feedstock packages built for variant linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf51.14.6root_base6.42.2"
 [feature.build.tasks."build-linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.38.6"]
 cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.38.6.yaml --target-platform linux-aarch64"
 description = "Build stir-feedstock with variant linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.38.6 directly (without setup scripts)"
@@ -245,24 +236,24 @@ description = "Debug stir-feedstock with variant linux_aarch64_c_compiler_versio
 [feature.build.tasks."inspect-linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.38.6"]
 cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.38.6.yaml"
 description = "List contents of stir-feedstock packages built for variant linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.38.6"
-[feature.build.tasks."build-linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.40.4"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.40.4.yaml --target-platform linux-aarch64"
-description = "Build stir-feedstock with variant linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.40.4 directly (without setup scripts)"
-[feature.build.tasks."debug-linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.40.4"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.40.4.yaml --target-platform linux-aarch64"
-description = "Debug stir-feedstock with variant linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.40.4 directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.40.4"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.40.4.yaml"
-description = "List contents of stir-feedstock packages built for variant linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.40.4"
-[feature.build.tasks."build-linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.36.14"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.36.14.yaml --target-platform linux-aarch64"
-description = "Build stir-feedstock with variant linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.36.14 directly (without setup scripts)"
-[feature.build.tasks."debug-linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.36.14"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.36.14.yaml --target-platform linux-aarch64"
-description = "Debug stir-feedstock with variant linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.36.14 directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.36.14"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.36.14.yaml"
-description = "List contents of stir-feedstock packages built for variant linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.36.14"
+[feature.build.tasks."build-linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.40.6"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.40.6.yaml --target-platform linux-aarch64"
+description = "Build stir-feedstock with variant linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.40.6 directly (without setup scripts)"
+[feature.build.tasks."debug-linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.40.6"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.40.6.yaml --target-platform linux-aarch64"
+description = "Debug stir-feedstock with variant linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.40.6 directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.40.6"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.40.6.yaml"
+description = "List contents of stir-feedstock packages built for variant linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.40.6"
+[feature.build.tasks."build-linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.42.2"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.42.2.yaml --target-platform linux-aarch64"
+description = "Build stir-feedstock with variant linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.42.2 directly (without setup scripts)"
+[feature.build.tasks."debug-linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.42.2"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.42.2.yaml --target-platform linux-aarch64"
+description = "Debug stir-feedstock with variant linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.42.2 directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.42.2"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.42.2.yaml"
+description = "List contents of stir-feedstock packages built for variant linux_aarch64_c_compiler_version14c_stdlib_version2.17cuda_compiler_version12.9cxx_compiler_version14hdf52root_base6.42.2"
 [feature.build.tasks."build-linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.38.6"]
 cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.38.6.yaml --target-platform linux-aarch64"
 description = "Build stir-feedstock with variant linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.38.6 directly (without setup scripts)"
@@ -272,24 +263,24 @@ description = "Debug stir-feedstock with variant linux_aarch64_c_compiler_versio
 [feature.build.tasks."inspect-linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.38.6"]
 cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.38.6.yaml"
 description = "List contents of stir-feedstock packages built for variant linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.38.6"
-[feature.build.tasks."build-linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.40.4"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.40.4.yaml --target-platform linux-aarch64"
-description = "Build stir-feedstock with variant linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.40.4 directly (without setup scripts)"
-[feature.build.tasks."debug-linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.40.4"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.40.4.yaml --target-platform linux-aarch64"
-description = "Debug stir-feedstock with variant linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.40.4 directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.40.4"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.40.4.yaml"
-description = "List contents of stir-feedstock packages built for variant linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.40.4"
-[feature.build.tasks."build-linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.36.14"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.36.14.yaml --target-platform linux-aarch64"
-description = "Build stir-feedstock with variant linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.36.14 directly (without setup scripts)"
-[feature.build.tasks."debug-linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.36.14"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.36.14.yaml --target-platform linux-aarch64"
-description = "Debug stir-feedstock with variant linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.36.14 directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.36.14"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.36.14.yaml"
-description = "List contents of stir-feedstock packages built for variant linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.36.14"
+[feature.build.tasks."build-linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.40.6"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.40.6.yaml --target-platform linux-aarch64"
+description = "Build stir-feedstock with variant linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.40.6 directly (without setup scripts)"
+[feature.build.tasks."debug-linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.40.6"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.40.6.yaml --target-platform linux-aarch64"
+description = "Debug stir-feedstock with variant linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.40.6 directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.40.6"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.40.6.yaml"
+description = "List contents of stir-feedstock packages built for variant linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.40.6"
+[feature.build.tasks."build-linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.42.2"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.42.2.yaml --target-platform linux-aarch64"
+description = "Build stir-feedstock with variant linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.42.2 directly (without setup scripts)"
+[feature.build.tasks."debug-linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.42.2"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.42.2.yaml --target-platform linux-aarch64"
+description = "Debug stir-feedstock with variant linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.42.2 directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.42.2"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.42.2.yaml"
+description = "List contents of stir-feedstock packages built for variant linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf51.14.6root_base6.42.2"
 [feature.build.tasks."build-linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.38.6"]
 cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.38.6.yaml --target-platform linux-aarch64"
 description = "Build stir-feedstock with variant linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.38.6 directly (without setup scripts)"
@@ -299,24 +290,24 @@ description = "Debug stir-feedstock with variant linux_aarch64_c_compiler_versio
 [feature.build.tasks."inspect-linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.38.6"]
 cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.38.6.yaml"
 description = "List contents of stir-feedstock packages built for variant linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.38.6"
-[feature.build.tasks."build-linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.40.4"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.40.4.yaml --target-platform linux-aarch64"
-description = "Build stir-feedstock with variant linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.40.4 directly (without setup scripts)"
-[feature.build.tasks."debug-linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.40.4"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.40.4.yaml --target-platform linux-aarch64"
-description = "Debug stir-feedstock with variant linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.40.4 directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.40.4"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.40.4.yaml"
-description = "List contents of stir-feedstock packages built for variant linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.40.4"
-[feature.build.tasks."build-linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.36.14"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.36.14.yaml --target-platform linux-aarch64"
-description = "Build stir-feedstock with variant linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.36.14 directly (without setup scripts)"
-[feature.build.tasks."debug-linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.36.14"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.36.14.yaml --target-platform linux-aarch64"
-description = "Debug stir-feedstock with variant linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.36.14 directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.36.14"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.36.14.yaml"
-description = "List contents of stir-feedstock packages built for variant linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.36.14"
+[feature.build.tasks."build-linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.40.6"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.40.6.yaml --target-platform linux-aarch64"
+description = "Build stir-feedstock with variant linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.40.6 directly (without setup scripts)"
+[feature.build.tasks."debug-linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.40.6"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.40.6.yaml --target-platform linux-aarch64"
+description = "Debug stir-feedstock with variant linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.40.6 directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.40.6"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.40.6.yaml"
+description = "List contents of stir-feedstock packages built for variant linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.40.6"
+[feature.build.tasks."build-linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.42.2"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.42.2.yaml --target-platform linux-aarch64"
+description = "Build stir-feedstock with variant linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.42.2 directly (without setup scripts)"
+[feature.build.tasks."debug-linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.42.2"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.42.2.yaml --target-platform linux-aarch64"
+description = "Debug stir-feedstock with variant linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.42.2 directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.42.2"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.42.2.yaml"
+description = "List contents of stir-feedstock packages built for variant linux_aarch64_c_compiler_version15c_stdlib_version2.17cuda_compiler_versionNonecxx_compiler_version15hdf52root_base6.42.2"
 [feature.build.tasks."build-linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.38.6"]
 cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.38.6.yaml --target-platform linux-aarch64"
 description = "Build stir-feedstock with variant linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.38.6 directly (without setup scripts)"
@@ -326,24 +317,24 @@ description = "Debug stir-feedstock with variant linux_aarch64_c_compiler_versio
 [feature.build.tasks."inspect-linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.38.6"]
 cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.38.6.yaml"
 description = "List contents of stir-feedstock packages built for variant linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.38.6"
-[feature.build.tasks."build-linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.40.4"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.40.4.yaml --target-platform linux-aarch64"
-description = "Build stir-feedstock with variant linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.40.4 directly (without setup scripts)"
-[feature.build.tasks."debug-linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.40.4"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.40.4.yaml --target-platform linux-aarch64"
-description = "Debug stir-feedstock with variant linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.40.4 directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.40.4"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.40.4.yaml"
-description = "List contents of stir-feedstock packages built for variant linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.40.4"
-[feature.build.tasks."build-linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.36.14"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.36.14.yaml --target-platform linux-aarch64"
-description = "Build stir-feedstock with variant linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.36.14 directly (without setup scripts)"
-[feature.build.tasks."debug-linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.36.14"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.36.14.yaml --target-platform linux-aarch64"
-description = "Debug stir-feedstock with variant linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.36.14 directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.36.14"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.36.14.yaml"
-description = "List contents of stir-feedstock packages built for variant linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.36.14"
+[feature.build.tasks."build-linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.40.6"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.40.6.yaml --target-platform linux-aarch64"
+description = "Build stir-feedstock with variant linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.40.6 directly (without setup scripts)"
+[feature.build.tasks."debug-linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.40.6"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.40.6.yaml --target-platform linux-aarch64"
+description = "Debug stir-feedstock with variant linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.40.6 directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.40.6"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.40.6.yaml"
+description = "List contents of stir-feedstock packages built for variant linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.40.6"
+[feature.build.tasks."build-linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.42.2"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.42.2.yaml --target-platform linux-aarch64"
+description = "Build stir-feedstock with variant linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.42.2 directly (without setup scripts)"
+[feature.build.tasks."debug-linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.42.2"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.42.2.yaml --target-platform linux-aarch64"
+description = "Debug stir-feedstock with variant linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.42.2 directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.42.2"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.42.2.yaml"
+description = "List contents of stir-feedstock packages built for variant linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf51.14.6root_base6.42.2"
 [feature.build.tasks."build-linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.38.6"]
 cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.38.6.yaml --target-platform linux-aarch64"
 description = "Build stir-feedstock with variant linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.38.6 directly (without setup scripts)"
@@ -353,24 +344,24 @@ description = "Debug stir-feedstock with variant linux_aarch64_c_compiler_versio
 [feature.build.tasks."inspect-linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.38.6"]
 cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.38.6.yaml"
 description = "List contents of stir-feedstock packages built for variant linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.38.6"
-[feature.build.tasks."build-linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.40.4"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.40.4.yaml --target-platform linux-aarch64"
-description = "Build stir-feedstock with variant linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.40.4 directly (without setup scripts)"
-[feature.build.tasks."debug-linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.40.4"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.40.4.yaml --target-platform linux-aarch64"
-description = "Debug stir-feedstock with variant linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.40.4 directly (without setup scripts)"
-[feature.build.tasks."inspect-linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.40.4"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.40.4.yaml"
-description = "List contents of stir-feedstock packages built for variant linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.40.4"
-[feature.build.tasks."build-osx_64_hdf51.14.6root_base6.36.14"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/osx_64_hdf51.14.6root_base6.36.14.yaml --target-platform osx-64"
-description = "Build stir-feedstock with variant osx_64_hdf51.14.6root_base6.36.14 directly (without setup scripts)"
-[feature.build.tasks."debug-osx_64_hdf51.14.6root_base6.36.14"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/osx_64_hdf51.14.6root_base6.36.14.yaml --target-platform osx-64"
-description = "Debug stir-feedstock with variant osx_64_hdf51.14.6root_base6.36.14 directly (without setup scripts)"
-[feature.build.tasks."inspect-osx_64_hdf51.14.6root_base6.36.14"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/osx_64_hdf51.14.6root_base6.36.14.yaml"
-description = "List contents of stir-feedstock packages built for variant osx_64_hdf51.14.6root_base6.36.14"
+[feature.build.tasks."build-linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.40.6"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.40.6.yaml --target-platform linux-aarch64"
+description = "Build stir-feedstock with variant linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.40.6 directly (without setup scripts)"
+[feature.build.tasks."debug-linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.40.6"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.40.6.yaml --target-platform linux-aarch64"
+description = "Debug stir-feedstock with variant linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.40.6 directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.40.6"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.40.6.yaml"
+description = "List contents of stir-feedstock packages built for variant linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.40.6"
+[feature.build.tasks."build-linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.42.2"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.42.2.yaml --target-platform linux-aarch64"
+description = "Build stir-feedstock with variant linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.42.2 directly (without setup scripts)"
+[feature.build.tasks."debug-linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.42.2"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.42.2.yaml --target-platform linux-aarch64"
+description = "Debug stir-feedstock with variant linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.42.2 directly (without setup scripts)"
+[feature.build.tasks."inspect-linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.42.2"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.42.2.yaml"
+description = "List contents of stir-feedstock packages built for variant linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15hdf52root_base6.42.2"
 [feature.build.tasks."build-osx_64_hdf51.14.6root_base6.38.6"]
 cmd = "rattler-build build --recipe recipe -m .ci_support/osx_64_hdf51.14.6root_base6.38.6.yaml --target-platform osx-64"
 description = "Build stir-feedstock with variant osx_64_hdf51.14.6root_base6.38.6 directly (without setup scripts)"
@@ -380,24 +371,24 @@ description = "Debug stir-feedstock with variant osx_64_hdf51.14.6root_base6.38.
 [feature.build.tasks."inspect-osx_64_hdf51.14.6root_base6.38.6"]
 cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/osx_64_hdf51.14.6root_base6.38.6.yaml"
 description = "List contents of stir-feedstock packages built for variant osx_64_hdf51.14.6root_base6.38.6"
-[feature.build.tasks."build-osx_64_hdf51.14.6root_base6.40.4"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/osx_64_hdf51.14.6root_base6.40.4.yaml --target-platform osx-64"
-description = "Build stir-feedstock with variant osx_64_hdf51.14.6root_base6.40.4 directly (without setup scripts)"
-[feature.build.tasks."debug-osx_64_hdf51.14.6root_base6.40.4"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/osx_64_hdf51.14.6root_base6.40.4.yaml --target-platform osx-64"
-description = "Debug stir-feedstock with variant osx_64_hdf51.14.6root_base6.40.4 directly (without setup scripts)"
-[feature.build.tasks."inspect-osx_64_hdf51.14.6root_base6.40.4"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/osx_64_hdf51.14.6root_base6.40.4.yaml"
-description = "List contents of stir-feedstock packages built for variant osx_64_hdf51.14.6root_base6.40.4"
-[feature.build.tasks."build-osx_64_hdf52root_base6.36.14"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/osx_64_hdf52root_base6.36.14.yaml --target-platform osx-64"
-description = "Build stir-feedstock with variant osx_64_hdf52root_base6.36.14 directly (without setup scripts)"
-[feature.build.tasks."debug-osx_64_hdf52root_base6.36.14"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/osx_64_hdf52root_base6.36.14.yaml --target-platform osx-64"
-description = "Debug stir-feedstock with variant osx_64_hdf52root_base6.36.14 directly (without setup scripts)"
-[feature.build.tasks."inspect-osx_64_hdf52root_base6.36.14"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/osx_64_hdf52root_base6.36.14.yaml"
-description = "List contents of stir-feedstock packages built for variant osx_64_hdf52root_base6.36.14"
+[feature.build.tasks."build-osx_64_hdf51.14.6root_base6.40.6"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/osx_64_hdf51.14.6root_base6.40.6.yaml --target-platform osx-64"
+description = "Build stir-feedstock with variant osx_64_hdf51.14.6root_base6.40.6 directly (without setup scripts)"
+[feature.build.tasks."debug-osx_64_hdf51.14.6root_base6.40.6"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/osx_64_hdf51.14.6root_base6.40.6.yaml --target-platform osx-64"
+description = "Debug stir-feedstock with variant osx_64_hdf51.14.6root_base6.40.6 directly (without setup scripts)"
+[feature.build.tasks."inspect-osx_64_hdf51.14.6root_base6.40.6"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/osx_64_hdf51.14.6root_base6.40.6.yaml"
+description = "List contents of stir-feedstock packages built for variant osx_64_hdf51.14.6root_base6.40.6"
+[feature.build.tasks."build-osx_64_hdf51.14.6root_base6.42.2"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/osx_64_hdf51.14.6root_base6.42.2.yaml --target-platform osx-64"
+description = "Build stir-feedstock with variant osx_64_hdf51.14.6root_base6.42.2 directly (without setup scripts)"
+[feature.build.tasks."debug-osx_64_hdf51.14.6root_base6.42.2"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/osx_64_hdf51.14.6root_base6.42.2.yaml --target-platform osx-64"
+description = "Debug stir-feedstock with variant osx_64_hdf51.14.6root_base6.42.2 directly (without setup scripts)"
+[feature.build.tasks."inspect-osx_64_hdf51.14.6root_base6.42.2"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/osx_64_hdf51.14.6root_base6.42.2.yaml"
+description = "List contents of stir-feedstock packages built for variant osx_64_hdf51.14.6root_base6.42.2"
 [feature.build.tasks."build-osx_64_hdf52root_base6.38.6"]
 cmd = "rattler-build build --recipe recipe -m .ci_support/osx_64_hdf52root_base6.38.6.yaml --target-platform osx-64"
 description = "Build stir-feedstock with variant osx_64_hdf52root_base6.38.6 directly (without setup scripts)"
@@ -407,24 +398,24 @@ description = "Debug stir-feedstock with variant osx_64_hdf52root_base6.38.6 dir
 [feature.build.tasks."inspect-osx_64_hdf52root_base6.38.6"]
 cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/osx_64_hdf52root_base6.38.6.yaml"
 description = "List contents of stir-feedstock packages built for variant osx_64_hdf52root_base6.38.6"
-[feature.build.tasks."build-osx_64_hdf52root_base6.40.4"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/osx_64_hdf52root_base6.40.4.yaml --target-platform osx-64"
-description = "Build stir-feedstock with variant osx_64_hdf52root_base6.40.4 directly (without setup scripts)"
-[feature.build.tasks."debug-osx_64_hdf52root_base6.40.4"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/osx_64_hdf52root_base6.40.4.yaml --target-platform osx-64"
-description = "Debug stir-feedstock with variant osx_64_hdf52root_base6.40.4 directly (without setup scripts)"
-[feature.build.tasks."inspect-osx_64_hdf52root_base6.40.4"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/osx_64_hdf52root_base6.40.4.yaml"
-description = "List contents of stir-feedstock packages built for variant osx_64_hdf52root_base6.40.4"
-[feature.build.tasks."build-osx_arm64_root_base6.36.14"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/osx_arm64_root_base6.36.14.yaml --target-platform osx-arm64"
-description = "Build stir-feedstock with variant osx_arm64_root_base6.36.14 directly (without setup scripts)"
-[feature.build.tasks."debug-osx_arm64_root_base6.36.14"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/osx_arm64_root_base6.36.14.yaml --target-platform osx-arm64"
-description = "Debug stir-feedstock with variant osx_arm64_root_base6.36.14 directly (without setup scripts)"
-[feature.build.tasks."inspect-osx_arm64_root_base6.36.14"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/osx_arm64_root_base6.36.14.yaml"
-description = "List contents of stir-feedstock packages built for variant osx_arm64_root_base6.36.14"
+[feature.build.tasks."build-osx_64_hdf52root_base6.40.6"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/osx_64_hdf52root_base6.40.6.yaml --target-platform osx-64"
+description = "Build stir-feedstock with variant osx_64_hdf52root_base6.40.6 directly (without setup scripts)"
+[feature.build.tasks."debug-osx_64_hdf52root_base6.40.6"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/osx_64_hdf52root_base6.40.6.yaml --target-platform osx-64"
+description = "Debug stir-feedstock with variant osx_64_hdf52root_base6.40.6 directly (without setup scripts)"
+[feature.build.tasks."inspect-osx_64_hdf52root_base6.40.6"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/osx_64_hdf52root_base6.40.6.yaml"
+description = "List contents of stir-feedstock packages built for variant osx_64_hdf52root_base6.40.6"
+[feature.build.tasks."build-osx_64_hdf52root_base6.42.2"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/osx_64_hdf52root_base6.42.2.yaml --target-platform osx-64"
+description = "Build stir-feedstock with variant osx_64_hdf52root_base6.42.2 directly (without setup scripts)"
+[feature.build.tasks."debug-osx_64_hdf52root_base6.42.2"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/osx_64_hdf52root_base6.42.2.yaml --target-platform osx-64"
+description = "Debug stir-feedstock with variant osx_64_hdf52root_base6.42.2 directly (without setup scripts)"
+[feature.build.tasks."inspect-osx_64_hdf52root_base6.42.2"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/osx_64_hdf52root_base6.42.2.yaml"
+description = "List contents of stir-feedstock packages built for variant osx_64_hdf52root_base6.42.2"
 [feature.build.tasks."build-osx_arm64_root_base6.38.6"]
 cmd = "rattler-build build --recipe recipe -m .ci_support/osx_arm64_root_base6.38.6.yaml --target-platform osx-arm64"
 description = "Build stir-feedstock with variant osx_arm64_root_base6.38.6 directly (without setup scripts)"
@@ -434,15 +425,24 @@ description = "Debug stir-feedstock with variant osx_arm64_root_base6.38.6 direc
 [feature.build.tasks."inspect-osx_arm64_root_base6.38.6"]
 cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/osx_arm64_root_base6.38.6.yaml"
 description = "List contents of stir-feedstock packages built for variant osx_arm64_root_base6.38.6"
-[feature.build.tasks."build-osx_arm64_root_base6.40.4"]
-cmd = "rattler-build build --recipe recipe -m .ci_support/osx_arm64_root_base6.40.4.yaml --target-platform osx-arm64"
-description = "Build stir-feedstock with variant osx_arm64_root_base6.40.4 directly (without setup scripts)"
-[feature.build.tasks."debug-osx_arm64_root_base6.40.4"]
-cmd = "rattler-build debug setup --recipe recipe -m .ci_support/osx_arm64_root_base6.40.4.yaml --target-platform osx-arm64"
-description = "Debug stir-feedstock with variant osx_arm64_root_base6.40.4 directly (without setup scripts)"
-[feature.build.tasks."inspect-osx_arm64_root_base6.40.4"]
-cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/osx_arm64_root_base6.40.4.yaml"
-description = "List contents of stir-feedstock packages built for variant osx_arm64_root_base6.40.4"
+[feature.build.tasks."build-osx_arm64_root_base6.40.6"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/osx_arm64_root_base6.40.6.yaml --target-platform osx-arm64"
+description = "Build stir-feedstock with variant osx_arm64_root_base6.40.6 directly (without setup scripts)"
+[feature.build.tasks."debug-osx_arm64_root_base6.40.6"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/osx_arm64_root_base6.40.6.yaml --target-platform osx-arm64"
+description = "Debug stir-feedstock with variant osx_arm64_root_base6.40.6 directly (without setup scripts)"
+[feature.build.tasks."inspect-osx_arm64_root_base6.40.6"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/osx_arm64_root_base6.40.6.yaml"
+description = "List contents of stir-feedstock packages built for variant osx_arm64_root_base6.40.6"
+[feature.build.tasks."build-osx_arm64_root_base6.42.2"]
+cmd = "rattler-build build --recipe recipe -m .ci_support/osx_arm64_root_base6.42.2.yaml --target-platform osx-arm64"
+description = "Build stir-feedstock with variant osx_arm64_root_base6.42.2 directly (without setup scripts)"
+[feature.build.tasks."debug-osx_arm64_root_base6.42.2"]
+cmd = "rattler-build debug setup --recipe recipe -m .ci_support/osx_arm64_root_base6.42.2.yaml --target-platform osx-arm64"
+description = "Debug stir-feedstock with variant osx_arm64_root_base6.42.2 directly (without setup scripts)"
+[feature.build.tasks."inspect-osx_arm64_root_base6.42.2"]
+cmd = "inspect_artifacts --recipe-dir recipe -m .ci_support/osx_arm64_root_base6.42.2.yaml"
+description = "List contents of stir-feedstock packages built for variant osx_arm64_root_base6.42.2"
 [feature.build.tasks."build-win_64_cuda_compiler_version12.9"]
 cmd = "rattler-build build --recipe recipe -m .ci_support/win_64_cuda_compiler_version12.9.yaml --target-platform win-64"
 description = "Build stir-feedstock with variant win_64_cuda_compiler_version12.9 directly (without setup scripts)"

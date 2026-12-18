@@ -23,8 +23,8 @@ cxx_compiler_version:
 docker_image:
 - quay.io/condaforge/linux-anvil-aarch64:alma10
 hdf5:
-- 1.14.6
-libboost_devel:
+- '2'
+libboost_headers:
 - '1.90'
 libitk_devel:
 - '5.4'
@@ -40,7 +40,7 @@ python:
 - 3.13.* *_cp313
 - 3.14.* *_cp314
 root_base:
-- 6.36.14
+- 6.40.6
 target_platform:
 - linux-aarch64
 zip_keys:
