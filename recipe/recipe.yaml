@@ -5,7 +5,7 @@ context:
   version: "6.5.0"
   # 6.5.0 + one commit for fixing test_listmode.py
   rev: "7ea5c91d627a96cfb74335e59bed7e5894596aac"
-  build_number: 3
+  build_number: 4
   dev_string: ""
   # lines below for dev build
   # need to increment dev number here when changing rev
@@ -24,6 +24,10 @@ source:
   rev: ${{ rev }}
   # tag: rel_${{ version }}
   depth: 200
+  patches:
+    # libc++ in C++23 mode (ROOT 6.42) no longer provides <new> transitively.
+    # Not yet upstream (UCL/STIR).
+    - patches/0001-fix-include-new-where-std-nothrow-is-used.patch
 
 build:
   number: ${{ build_number + 200 if with_cuda else build_number }}

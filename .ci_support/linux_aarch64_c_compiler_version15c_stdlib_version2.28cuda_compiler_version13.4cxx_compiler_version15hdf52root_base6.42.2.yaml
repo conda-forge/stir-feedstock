@@ -24,7 +24,7 @@ docker_image:
 - quay.io/condaforge/linux-anvil-aarch64:alma10
 hdf5:
 - '2'
-libboost_devel:
+libboost_headers:
 - '1.90'
 libitk_devel:
 - '5.4'
@@ -40,7 +40,7 @@ python:
 - 3.13.* *_cp313
 - 3.14.* *_cp314
 root_base:
-- 6.40.4
+- 6.42.2
 target_platform:
 - linux-aarch64
 zip_keys:

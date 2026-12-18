@@ -1,0 +1,55 @@
+From d070b662cb4d78c0788e1b63735ca9d3244daf59 Mon Sep 17 00:00:00 2001
+From: Chris Burr <christopher.burr@cern.ch>
+Date: Fri, 18 Dec 2026 19:46:16 +0100
+Subject: [PATCH 1/2] fix: include <new> where std::nothrow is used
+
+The SPECTUB and PinholeSPECTUB sources use std::nothrow without
+including <new>, relying on it arriving transitively. libc++ drops many
+transitive includes in C++23 mode, so building against ROOT 6.42 (which
+forces C++23) with clang/libc++ fails with
+"no member named 'nothrow' in namespace 'std'".
+---
+ src/recon_buildblock/PinholeSPECTUB_Tools.cxx          | 1 +
+ src/recon_buildblock/ProjMatrixByBinPinholeSPECTUB.cxx | 1 +
+ src/recon_buildblock/ProjMatrixByBinSPECTUB.cxx        | 1 +
+ 3 files changed, 3 insertions(+)
+
+diff --git a/src/recon_buildblock/PinholeSPECTUB_Tools.cxx b/src/recon_buildblock/PinholeSPECTUB_Tools.cxx
+index 103f3afc..f46347fb 100644
+--- a/src/recon_buildblock/PinholeSPECTUB_Tools.cxx
++++ b/src/recon_buildblock/PinholeSPECTUB_Tools.cxx
+@@ -15,6 +15,7 @@
+ // system libraries
+ #include <fstream>
+ #include <cstdlib>
++#include <new>
+ #include <string>
+ #include <sstream>
+ #include <cmath>
+diff --git a/src/recon_buildblock/ProjMatrixByBinPinholeSPECTUB.cxx b/src/recon_buildblock/ProjMatrixByBinPinholeSPECTUB.cxx
+index 2540b7bd..6970b714 100644
+--- a/src/recon_buildblock/ProjMatrixByBinPinholeSPECTUB.cxx
++++ b/src/recon_buildblock/ProjMatrixByBinPinholeSPECTUB.cxx
+@@ -25,6 +25,7 @@
+ #include <string>
+ #include <vector>
+ #include <cstdlib>
++#include <new>
+ 
+ using std::endl;
+ using std::nothrow;
+diff --git a/src/recon_buildblock/ProjMatrixByBinSPECTUB.cxx b/src/recon_buildblock/ProjMatrixByBinSPECTUB.cxx
+index 1f79ddf0..58114894 100644
+--- a/src/recon_buildblock/ProjMatrixByBinSPECTUB.cxx
++++ b/src/recon_buildblock/ProjMatrixByBinSPECTUB.cxx
+@@ -53,6 +53,7 @@
+ #include <string>
+ #include <vector>
+ #include <cstdlib>
++#include <new>
+ #include <cmath>
+ 
+ //... user defined libraries .............................................................
+-- 
+2.55.0
+

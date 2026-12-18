@@ -24,7 +24,7 @@ docker_image:
 - quay.io/condaforge/linux-anvil-aarch64:alma10
 hdf5:
 - 1.14.6
-libboost_devel:
+libboost_headers:
 - '1.90'
 libitk_devel:
 - '5.4'

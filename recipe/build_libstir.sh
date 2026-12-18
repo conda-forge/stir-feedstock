@@ -19,6 +19,9 @@ fi
 # exclude more tests when using parallelproj with CUDA
 if [[ ${cuda_compiler_version:-None} != "None" ]]; then
   CTEST_EXCLUDES="${CTEST_EXCLUDES}|parallelproj|test_blocks_on_cylindrical_projectors"
+  # CMake gives .cu sources the C++ standard when CUDA_STANDARD is unset, and conda-forge
+  # builds ROOT 6.42 as C++23, which nvcc < 13.3 lacks and nvcc 13.4 on aarch64 crashes on.
+  EXTRA_OPTS="${EXTRA_OPTS} -DCMAKE_CUDA_STANDARD=20"
 fi
 
 echo "Excluding run-time tests ${CTEST_EXCLUDES}"
